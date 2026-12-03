@@ -1,0 +1,49 @@
+{
+  "dataset": "BEIR SciFact / test",
+  "dataset_url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+  "dataset_sha256": {
+    "corpus.jsonl": "dec31c8182f3d744c7d2c09423756fd1d17cbef75808db13ba01cc0aab4d1ac6",
+    "queries.jsonl": "8ff84a7c903f722981cd8d595c022660140c51867b27608a6d4910db86080313",
+    "qrels/test.tsv": "0864bb985e0ca2367ba217977e72004d549054b2b06666ed9d4825ac7c21284c"
+  },
+  "queries": 300,
+  "corpus": 5183,
+  "judgments": "Official positive qrels; unjudged documents are scored as nonrelevant.",
+  "setup": {
+    "embedding_model": "model",
+    "embedding_revision": null,
+    "embedding_weights_sha256": "ef666efab1e20b451d305ff8249228b6d97a60e917f165f162f4f9e96e40ae4e",
+    "reranker_model": null,
+    "reranker_revision": null,
+    "rerank_depth": null,
+    "rrf_k": 60,
+    "device": "cuda:0",
+    "versions": {
+      "torch": "2.7.1+cu118",
+      "sentence-transformers": "6.1.0",
+      "transformers": "5.19.0"
+    },
+    "bm25_index_seconds": 0.694,
+    "model_load_seconds": 14.947,
+    "document_encoding_seconds": 160.671,
+    "latency_scope": "Local per-query stages with an in-memory index and precomputed document vectors. Excludes metadata APIs and query rewriting."
+  },
+  "results": {
+    "bm25": {
+      "precision@5": 0.157333,
+      "recall@10": 0.790778,
+      "mrr@10": 0.640914,
+      "ndcg@10": 0.672688,
+      "p50_ms": 5.84,
+      "p95_ms": 9.41
+    },
+    "hybrid": {
+      "precision@5": 0.179333,
+      "recall@10": 0.872778,
+      "mrr@10": 0.702107,
+      "ndcg@10": 0.739104,
+      "p50_ms": 27.85,
+      "p95_ms": 35.35
+    }
+  }
+}

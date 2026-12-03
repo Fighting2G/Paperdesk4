@@ -1,0 +1,13 @@
+fastapi==0.142.2
+uvicorn==0.54.0
+httpx==0.28.1
+python-dotenv==1.2.3
+pydantic-ai-slim[openai]==2.52.0
+openai==3.19.0
+pytest==9.1.1
+pypdf==6.19.0
+python-multipart==0.0.32
+reportlab==5.0.1
+bibtexparser==2.0.1
+rispy==0.10.0
+XXXXXXXXXX

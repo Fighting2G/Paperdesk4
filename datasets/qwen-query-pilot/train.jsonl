@@ -1,0 +1,48 @@
+{"question":"找2020到2024年用图神经网络做短期交通流预测的论文，不要综述","plan":{"queries":["short-term traffic flow prediction graph neural networks"],"focus":"找2020到2024年用图神经网络做短期交通流预测的论文，不要综述","year_from":2020,"year_to":2024,"excluded_terms":["survey","review"]}}
+{"question":"找使用多头注意力做地铁客流预测的文章","plan":{"queries":["metro passenger flow prediction multi-head attention"],"focus":"找使用多头注意力做地铁客流预测的文章","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"想看动态图卷积怎么做高速公路交通预测，2021年以后","plan":{"queries":["dynamic graph convolution highway traffic forecasting"],"focus":"想看动态图卷积怎么做高速公路交通预测，2021年以后","year_from":2022,"year_to":null,"excluded_terms":[]}}
+{"question":"有没有用时空图网络预测道路速度的工作，排除综述","plan":{"queries":["spatiotemporal graph neural networks road speed prediction"],"focus":"有没有用时空图网络预测道路速度的工作，排除综述","year_from":null,"year_to":null,"excluded_terms":["survey","review"]}}
+{"question":"想找 DCRNN 的交通速度预测研究","plan":{"queries":["DCRNN traffic speed forecasting"],"focus":"想找 DCRNN 的交通速度预测研究","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"找2023至2025年基于图神经网络预测出租车需求的研究","plan":{"queries":["taxi demand prediction graph neural networks"],"focus":"找2023至2025年基于图神经网络预测出租车需求的研究","year_from":2023,"year_to":2025,"excluded_terms":[]}}
+{"question":"找利用天气数据做短时交通预测的论文","plan":{"queries":["short-term traffic forecasting weather data"],"focus":"找利用天气数据做短时交通预测的论文","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"有哪些论文研究缺失传感器数据下的交通流预测，2020年起","plan":{"queries":["traffic flow prediction missing sensor data"],"focus":"有哪些论文研究缺失传感器数据下的交通流预测，2020年起","year_from":2020,"year_to":null,"excluded_terms":[]}}
+{"question":"找用检索增强生成减少大模型幻觉的工作","plan":{"queries":["retrieval augmented generation hallucination reduction"],"focus":"找用检索增强生成减少大模型幻觉的工作","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"看一下2024年之前关于 RAG 事实一致性评估的论文","plan":{"queries":["RAG factual consistency evaluation"],"focus":"看一下2024年之前关于 RAG 事实一致性评估的论文","year_from":null,"year_to":2023,"excluded_terms":[]}}
+{"question":"找 Ragas 的评估方法论文，排除博客","plan":{"queries":["Ragas retrieval augmented generation evaluation"],"focus":"找 Ragas 的评估方法论文，排除博客","year_from":null,"year_to":null,"excluded_terms":["blog"]}}
+{"question":"找2022到2025年多跳问答中的稠密检索","plan":{"queries":["multi-hop question answering dense retrieval"],"focus":"找2022到2025年多跳问答中的稠密检索","year_from":2022,"year_to":2025,"excluded_terms":[]}}
+{"question":"想找把 BM25 和稠密检索融合的工作，不要 survey","plan":{"queries":["BM25 dense retrieval hybrid ranking"],"focus":"想找把 BM25 和稠密检索融合的工作，不要 survey","year_from":null,"year_to":null,"excluded_terms":["survey"]}}
+{"question":"找基于 RRF 的混合文档排序研究，2020年及之后","plan":{"queries":["reciprocal rank fusion RRF hybrid document ranking"],"focus":"找基于 RRF 的混合文档排序研究，2020年及之后","year_from":2020,"year_to":null,"excluded_terms":[]}}
+{"question":"想了解查询扩展对文献检索召回的影响","plan":{"queries":["query expansion scholarly literature retrieval recall"],"focus":"想了解查询扩展对文献检索召回的影响","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"有没有用对比学习训练文本嵌入的研究，排除综述","plan":{"queries":["contrastive learning text embeddings"],"focus":"有没有用对比学习训练文本嵌入的研究，排除综述","year_from":null,"year_to":null,"excluded_terms":["survey","review"]}}
+{"question":"找2021到2023年神经排序器的知识蒸馏研究","plan":{"queries":["knowledge distillation neural rerankers"],"focus":"找2021到2023年神经排序器的知识蒸馏研究","year_from":2021,"year_to":2023,"excluded_terms":[]}}
+{"question":"找用困难负样本训练双编码检索器的论文","plan":{"queries":["hard negative mining bi-encoder dense retrieval"],"focus":"找用困难负样本训练双编码检索器的论文","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"找 Transformer 做语音识别的论文，2019至2022年","plan":{"queries":["Transformer automatic speech recognition"],"focus":"找 Transformer 做语音识别的论文，2019至2022年","year_from":2019,"year_to":2022,"excluded_terms":[]}}
+{"question":"想找 Whisper 在中文语音识别上的研究，不要教程","plan":{"queries":["Whisper Mandarin automatic speech recognition"],"focus":"想找 Whisper 在中文语音识别上的研究，不要教程","year_from":null,"year_to":null,"excluded_terms":["tutorial"]}}
+{"question":"找2020年及以后低资源语音识别的自监督学习方法","plan":{"queries":["self-supervised learning low-resource speech recognition"],"focus":"找2020年及以后低资源语音识别的自监督学习方法","year_from":2020,"year_to":null,"excluded_terms":[]}}
+{"question":"找用 Conformer 做流式语音识别的文章","plan":{"queries":["Conformer streaming automatic speech recognition"],"focus":"找用 Conformer 做流式语音识别的文章","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"找图神经网络用于推荐系统冷启动的研究，排除 survey 和 tutorial","plan":{"queries":["graph neural networks cold-start recommendation"],"focus":"找图神经网络用于推荐系统冷启动的研究，排除 survey 和 tutorial","year_from":null,"year_to":null,"excluded_terms":["survey","tutorial"]}}
+{"question":"找2021至2024年用协同过滤做序列推荐的工作","plan":{"queries":["collaborative filtering sequential recommendation"],"focus":"找2021至2024年用协同过滤做序列推荐的工作","year_from":2021,"year_to":2024,"excluded_terms":[]}}
+{"question":"找矩阵分解做隐式反馈推荐的论文，2018年及以前","plan":{"queries":["matrix factorization implicit feedback recommendation"],"focus":"找矩阵分解做隐式反馈推荐的论文，2018年及以前","year_from":null,"year_to":2018,"excluded_terms":[]}}
+{"question":"找图神经网络解释推荐结果的文章","plan":{"queries":["graph neural networks explainable recommendation"],"focus":"找图神经网络解释推荐结果的文章","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"找2022年起用多模态信息做商品推荐的工作","plan":{"queries":["multimodal product recommendation"],"focus":"找2022年起用多模态信息做商品推荐的工作","year_from":2022,"year_to":null,"excluded_terms":[]}}
+{"question":"找新闻推荐中的用户兴趣建模论文，不要综述","plan":{"queries":["user interest modeling news recommendation"],"focus":"找新闻推荐中的用户兴趣建模论文，不要综述","year_from":null,"year_to":null,"excluded_terms":["survey","review"]}}
+{"question":"找在机器翻译中使用术语约束的论文","plan":{"queries":["terminology-constrained machine translation"],"focus":"找在机器翻译中使用术语约束的论文","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"找2020到2023年中英机器翻译的领域适应研究","plan":{"queries":["Chinese English machine translation domain adaptation"],"focus":"找2020到2023年中英机器翻译的领域适应研究","year_from":2020,"year_to":2023,"excluded_terms":[]}}
+{"question":"找低资源机器翻译使用回译的论文，排除教程","plan":{"queries":["back-translation low-resource machine translation"],"focus":"找低资源机器翻译使用回译的论文，排除教程","year_from":null,"year_to":null,"excluded_terms":["tutorial"]}}
+{"question":"找用 BERT 做中文命名实体识别的论文","plan":{"queries":["BERT Chinese named entity recognition"],"focus":"找用 BERT 做中文命名实体识别的论文","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"找跨文档共指消解在2021年以前的研究","plan":{"queries":["cross-document coreference resolution"],"focus":"找跨文档共指消解在2021年以前的研究","year_from":null,"year_to":2020,"excluded_terms":[]}}
+{"question":"有没有2023年至2025年用长上下文做多文档摘要的论文","plan":{"queries":["long-context models multi-document summarization"],"focus":"有没有2023年至2025年用长上下文做多文档摘要的论文","year_from":2023,"year_to":2025,"excluded_terms":[]}}
+{"question":"找摘要的事实一致性评价方法，不要综述文章","plan":{"queries":["factual consistency evaluation text summarization"],"focus":"找摘要的事实一致性评价方法，不要综述文章","year_from":null,"year_to":null,"excluded_terms":["survey","review"]}}
+{"question":"想找图像去噪里的扩散模型，2022年以后","plan":{"queries":["diffusion models image denoising"],"focus":"想找图像去噪里的扩散模型，2022年以后","year_from":2023,"year_to":null,"excluded_terms":[]}}
+{"question":"找基于 Vision Transformer 的遥感场景分类论文","plan":{"queries":["Vision Transformer remote sensing scene classification"],"focus":"找基于 Vision Transformer 的遥感场景分类论文","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"找2020到2024年用迁移学习做工业缺陷检测的工作","plan":{"queries":["transfer learning industrial defect detection"],"focus":"找2020到2024年用迁移学习做工业缺陷检测的工作","year_from":2020,"year_to":2024,"excluded_terms":[]}}
+{"question":"找航拍图像的小目标检测论文，排除综述","plan":{"queries":["small object detection aerial imagery"],"focus":"找航拍图像的小目标检测论文，排除综述","year_from":null,"year_to":null,"excluded_terms":["survey","review"]}}
+{"question":"想看 YOLO 在实时行人检测中的应用","plan":{"queries":["YOLO real-time pedestrian detection"],"focus":"想看 YOLO 在实时行人检测中的应用","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"找2022年起用深度学习做光伏发电功率预测的论文","plan":{"queries":["deep learning photovoltaic power forecasting"],"focus":"找2022年起用深度学习做光伏发电功率预测的论文","year_from":2022,"year_to":null,"excluded_terms":[]}}
+{"question":"找风电预测中的概率预测方法，排除教程","plan":{"queries":["probabilistic wind power forecasting"],"focus":"找风电预测中的概率预测方法，排除教程","year_from":null,"year_to":null,"excluded_terms":["tutorial"]}}
+{"question":"找电力负荷预测使用 LSTM 的文章，2018至2022年","plan":{"queries":["LSTM electricity load forecasting"],"focus":"找电力负荷预测使用 LSTM 的文章，2018至2022年","year_from":2018,"year_to":2022,"excluded_terms":[]}}
+{"question":"找使用联邦学习做时序异常检测的研究","plan":{"queries":["federated learning time series anomaly detection"],"focus":"找使用联邦学习做时序异常检测的研究","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"找2021年以前处理不规则采样时间序列的深度学习工作","plan":{"queries":["deep learning irregularly sampled time series"],"focus":"找2021年以前处理不规则采样时间序列的深度学习工作","year_from":null,"year_to":2020,"excluded_terms":[]}}
+{"question":"找物联网传感器故障检测，2020年起，不看综述","plan":{"queries":["IoT sensor fault detection"],"focus":"找物联网传感器故障检测，2020年起，不看综述","year_from":2020,"year_to":null,"excluded_terms":["survey","review"]}}
+{"question":"有没有用 LoRA 适配小语言模型做信息抽取的论文","plan":{"queries":["LoRA small language models information extraction"],"focus":"有没有用 LoRA 适配小语言模型做信息抽取的论文","year_from":null,"year_to":null,"excluded_terms":[]}}
+{"question":"找2023到2025年 QLoRA 在领域适配的工作，排除博客","plan":{"queries":["QLoRA language model domain adaptation"],"focus":"找2023到2025年 QLoRA 在领域适配的工作，排除博客","year_from":2023,"year_to":2025,"excluded_terms":["blog"]}}

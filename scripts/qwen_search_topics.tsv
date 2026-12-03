@@ -1,0 +1,61 @@
+# Chinese topic and English query, separated by a tab.
+交通流量预测	traffic flow forecasting
+城市路网交通拥堵预测	urban road network traffic congestion prediction
+时空 Transformer 做道路速度预测	spatiotemporal transformer road speed forecasting
+基于图卷积的交通事故风险预测	graph convolution traffic accident risk prediction
+用天气数据预测共享单车需求	weather data bike sharing demand prediction
+高速公路的交通流概率预测	probabilistic highway traffic flow forecasting
+用轨迹数据估计公交到站时间	trajectory data bus arrival time estimation
+信号交叉口的排队长度估计	signalized intersection queue length estimation
+针对传感器缺失的交通数据插补	traffic data imputation missing sensors
+跨城市的交通预测迁移学习	cross-city transfer learning traffic forecasting
+节假日地铁客流异常预测	holiday metro passenger flow anomaly prediction
+充电站选址与交通流的联合优化	electric vehicle charging station placement traffic flow joint optimization
+检索增强生成里的引用可追溯性	retrieval augmented generation citation provenance
+用 BM25 和稠密检索做混合召回	BM25 dense retrieval hybrid search
+文档切块对 RAG 效果的影响	document chunking retrieval augmented generation effectiveness
+带证据的长文档问答	evidence grounded long document question answering
+用交叉编码器对医学文献排序	cross encoder biomedical literature reranking
+学术搜索的查询意图识别	query intent classification academic search
+多语言论文摘要的语义匹配	multilingual research abstract semantic matching
+利用困难负例训练文本向量	hard negative mining text embedding training
+用合成查询提升稠密检索	synthetic queries dense retrieval
+基于知识图谱的论文推荐	knowledge graph academic paper recommendation
+跨语言检索中英文专有名词保留	cross-lingual retrieval named entity preservation
+法律文档中基于证据的问答	evidence grounded legal document question answering
+少样本医疗文本分类	few-shot clinical text classification
+多轮对话的上下文压缩	multi-turn dialogue context compression
+大语言模型的函数调用准确性	large language model function calling accuracy
+用 QLoRA 进行领域适配	QLoRA domain adaptation language models
+低秩适配器的合并方法	LoRA adapter merging methods
+轻量模型的知识蒸馏	knowledge distillation small language models
+结构化 JSON 生成的约束解码	constrained decoding structured JSON generation
+长上下文模型的位置编码	long-context language model positional encoding
+语言模型置信度校准	confidence calibration language models
+对比学习在小样本目标检测中的应用	contrastive learning few-shot object detection
+遥感图像中的道路提取	road extraction remote sensing images
+低光照条件的图像增强	low-light image enhancement
+视频目标跟踪中的遮挡处理	occlusion handling video object tracking
+自监督医学图像分割	self-supervised medical image segmentation
+点云配准中的几何特征	geometric features point cloud registration
+多模态遥感土地覆盖分类	multimodal remote sensing land cover classification
+时空图卷积在空气质量预测中的应用	spatiotemporal graph convolution air quality forecasting
+基于 Transformer 的风速预测	transformer wind speed forecasting
+太阳能发电功率的概率预测	probabilistic solar power forecasting
+异常检测在工业传感器数据中的应用	anomaly detection industrial sensor data
+用图注意力预测电力负荷	graph attention electricity load forecasting
+图神经网络在供应链需求预测中的应用	graph neural networks supply chain demand forecasting
+光伏电站故障诊断	photovoltaic power plant fault diagnosis
+长周期用电需求预测	long-horizon electricity demand forecasting
+低资源语音识别的自监督学习	self-supervised learning low-resource speech recognition
+面向嘈杂环境的语音分离	speech separation noisy environments
+用知识蒸馏压缩语音识别模型	knowledge distillation speech recognition compression
+基于时序对比学习的人体活动识别	temporal contrastive learning human activity recognition
+稀疏传感器下的室内定位	indoor localization sparse sensors
+城市热岛的时空建模	urban heat island spatiotemporal modeling
+短临降水预测的深度学习方法	deep learning precipitation nowcasting
+边缘设备上的模型量化	model quantization edge devices
+用时序卷积做剩余寿命预测	temporal convolution remaining useful life prediction
+联邦学习中的客户端采样	federated learning client sampling
+图对比学习中的负采样	graph contrastive learning negative sampling
+时序异常检测的可解释性	interpretable time series anomaly detection

@@ -1,0 +1,200 @@
+{
+  "train_count": 48,
+  "epochs": 3,
+  "seed": 42,
+  "rank": 8,
+  "gradient_accumulation": 4,
+  "learning_rate": 0.0001,
+  "compute_dtype": "torch.bfloat16",
+  "training_seconds": 300.9,
+  "peak_reserved_gib": 3.32,
+  "epoch_loss": [
+    1.350332494204243,
+    0.3285653218626976,
+    0.1655289309176927
+  ],
+  "before": {
+    "total": 12,
+    "valid": 0,
+    "constraints": 0,
+    "keywords": 0,
+    "examples": [
+      {
+        "question": "找2022到2025年基于强化学习做交通信号控制的文章，不看综述",
+        "output": "```json\n{\n  \"queries\": \"reinforcement learning and traffic signal control\",\n  \"focus\": \"交通信号控制\",\n  \"year_from\": null,\n  \"year_to\": null,\n  \"excluded_terms\": []\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "想找 STGCN 用在路网交通预测里的工作",
+        "output": "```json\n{\n  \"queries\": \"STGCN in road network traffic prediction\",\n  \"focus\": \"STGCN\",\n  \"year_from\": null,\n  \"year_to\": null,\n  \"excluded_terms\": []\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "找 2021 年之前的图注意力网络节点分类研究",
+        "output": "```json\n{\n  \"queries\": \"graph attention network node classification\",\n  \"focus\": \"node classification\",\n  \"year_from\": null,\n  \"year_to\": null,\n  \"excluded_terms\": []\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "有把检索增强生成用到代码补全的论文吗，2023年起",
+        "output": "```json\n{\n  \"queries\": \"code completion using retrieval augmented generation\",\n  \"focus\": \"code completion\",\n  \"year_from\": null,\n  \"year_to\": null,\n  \"excluded_terms\": []\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "帮我找英文文章，讲 ColBERT 的后期交互，排除博客和教程",
+        "output": "```json\n{\n  \"queries\": \"ColBERT later interaction\",\n  \"focus\": \"ColBERT\",\n  \"year_from\": null,\n  \"year_to\": null,\n  \"excluded_terms\": [\"blog\", \"tutorial\"]\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "找2020至2023年对话检索里的上下文查询改写",
+        "output": "```json\n{\n  \"queries\": \"contextual queries in dialogue retrieval\",\n  \"focus\": \"对话检索\",\n  \"year_from\": null,\n  \"year_to\": null,\n  \"excluded_terms\": []\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "找量化感知训练用于语音增强的论文，排除综述",
+        "output": "```json\n{\n  \"queries\": \"quantized perception training in speech enhancement\",\n  \"focus\": \"quantized perception training in speech enhancement\",\n  \"year_from\": null,\n  \"year_to\": null,\n  \"excluded_terms\": []\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "找2024年及以后用大语言模型自动生成数据清洗规则的研究",
+        "output": "```json\n{\n  \"queries\": \"large language model data cleaning rules 2024+\",\n  \"focus\": \"data cleaning rules\",\n  \"year_from\": null,\n  \"year_to\": null,\n  \"excluded_terms\": []\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "想找 Perceiver IO 用于点云分割的研究，排除 survey",
+        "output": "```json\n{\n  \"queries\": \"Perceiver IO for point cloud segmentation\",\n  \"focus\": \"point cloud segmentation\",\n  \"year_from\": null,\n  \"year_to\": null,\n  \"excluded_terms\": []\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "查一下2019到2022年间用迁移学习进行风机故障诊断的论文",
+        "output": "```json\n{\n  \"queries\": \"migration learning and wind turbine fault diagnosis\",\n  \"focus\": \"wind turbine fault diagnosis\",\n  \"year_from\": null,\n  \"year_to\": 2022,\n  \"excluded_terms\": []\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "查 2024 年之前用时序图做金融欺诈检测的工作，排除评论文章",
+        "output": "```json\n{\n  \"queries\": \"sequence diagram financial fraud detection\",\n  \"focus\": \"金融欺诈检测\",\n  \"year_from\": null,\n  \"year_to\": null,\n  \"excluded_terms\": []\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "我想找有哪些方法用不确定性估计做主动学习",
+        "output": "```json\n{\n  \"queries\": \"methods for uncertainty estimation in active learning\",\n  \"focus\": \"uncertainty estimation\",\n  \"year_from\": null,\n  \"year_to\": null,\n  \"excluded_terms\": []\n}\n```",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      }
+    ]
+  },
+  "after": {
+    "total": 12,
+    "valid": 11,
+    "constraints": 7,
+    "keywords": 8,
+    "examples": [
+      {
+        "question": "找2022到2025年基于强化学习做交通信号控制的文章，不看综述",
+        "output": "{\"queries\":[\"reinforcement learning traffic signal control\"],\"focus\":\"找2022到2025年基于强化学习做交通信号控制的文章，不看综述\",\"year_from\":2022,\"year_to\":2025,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true
+      },
+      {
+        "question": "想找 STGCN 用在路网交通预测里的工作",
+        "output": "{\"queries\":[\"STGCN traffic forecasting\"],\"focus\":\"想找 STGCN 用在路网交通预测里的工作\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true
+      },
+      {
+        "question": "找 2021 年之前的图注意力网络节点分类研究",
+        "output": "{\"queries\":[\"node classification graph attention networks\"],\"focus\":\"找 2021 幸福\",\"year_from\":null,\"year_to\":2020,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true
+      },
+      {
+        "question": "有把检索增强生成用到代码补全的论文吗，2023年起",
+        "output": "{\"queries\":[\"code completion retrieval augmented generation\"],\"focus\":\"有把检索增强生成用到代码补全的论文吗，2023年起\",\"year_from\":2023,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true
+      },
+      {
+        "question": "帮我找英文文章，讲 ColBERT 的后期交互，排除博客和教程",
+        "output": "{\"queries\":[\"ColBERT later interaction\"],\"focus\":\"帮我找英文文章，讲 ColBERT 的后期交互，排除博客和教程\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"blog tutorial\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "找2020至2023年对话检索里的上下文查询改写",
+        "output": "{\"queries\":[\"contextual dialogue retrieval\"],\"focus\":\"找2020至2023年对话检索里的上下文查询改写\",\"year_from\":2020,\"year_to\":2023,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": false
+      },
+      {
+        "question": "找量化感知训练用于语音增强的论文，排除综述",
+        "output": "{\"queries\":[\"quantized attention speech enhancement\"],\"focus\":\"找量化感知训练用于语音增强的论文，排除综述\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"survey\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "找2024年及以后用大语言模型自动生成数据清洗规则的研究",
+        "output": "{\"queries\":[\"large language models data cleaning data cleaning rules\"],\"focus\":\"找2024年及以后用大语言模型自动生成数据清洗规则的研究\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true
+      },
+      {
+        "question": "想找 Perceiver IO 用于点云分割的研究，排除 survey",
+        "output": "{\"queries\":[\"Perceiver IO point cloud segmentation\"],\"focus\":\"想找 Perceiver IO 用于点云分割的研究，排除 survey\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"survey\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true
+      },
+      {
+        "question": "查一下2019到2022年间用迁移学习进行风机故障诊断的论文",
+        "output": "{\"queries\":[\"wind turbine fault diagnosis transfer learning\"],\"focus\":\"查一下2019到2022年间用迁移学习进行风机故障诊断的论文\",\"year_from\":2019,\"year_to\":2022,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true
+      },
+      {
+        "question": "查 2024 年之前用时序图做金融欺诈检测的工作，排除评论文章",
+        "output": "{\"queries\":[\"sequence diagrams fraud detection financial fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection",
+        "valid": false,
+        "constraints": false,
+        "keywords": false
+      },
+      {
+        "question": "我想找有哪些方法用不确定性估计做主动学习",
+        "output": "{\"queries\":[\"uncertainty estimation active learning\"],\"focus\":\"我想找有哪些方法用不确定性估计做主动学习\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true
+      }
+    ]
+  }
+}

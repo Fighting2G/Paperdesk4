@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "pilot_train": 48,
+  "synthetic_train": 600,
+  "topics": 60,
+  "pilot_test": 12,
+  "new_holdout": 20
+}

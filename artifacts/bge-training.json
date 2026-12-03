@@ -1,0 +1,22 @@
+{
+  "base_model": "BAAI/bge-small-en-v1.5",
+  "base_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "train_qrels_sha256": "a53f2114831916c096b6c37d9e54da68cef4efdcdbd5ed46533601af972acf1d",
+  "train_queries": 723,
+  "validation_queries": 80,
+  "train_triplets": 825,
+  "validation_triplets": 85,
+  "seed": 42,
+  "epochs": 2,
+  "batch_size": 8,
+  "training_max_length": 384,
+  "device": "cuda:0",
+  "best_validation_loss": 0.14883513748645782,
+  "learning_rate": 2e-05,
+  "mixed_precision": "fp16",
+  "versions": {
+    "torch": "2.7.1+cu118",
+    "sentence-transformers": "6.1.0",
+    "transformers": "5.19.0"
+  }
+}

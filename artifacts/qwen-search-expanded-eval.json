@@ -1,0 +1,569 @@
+{
+  "train_count": 648,
+  "test_sha256": "8166c487d9ca00e6089bb3d33873717f02af0a3a78067e0e29e1d635f5ccdf61",
+  "evaluation_seconds": 784.7,
+  "before": {
+    "total": 32,
+    "valid": 30,
+    "constraints": 14,
+    "keywords": 24,
+    "all_correct": 12,
+    "examples": [
+      {
+        "question": "找2022到2025年基于强化学习做交通信号控制的文章，不看综述",
+        "output": "{\"queries\":[\"reinforcement learning traffic signal control\"],\"focus\":\"找2022到2025年基于强化学习做交通信号控制的文章，不看综述\",\"year_from\":2022,\"year_to\":2025,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "想找 STGCN 用在路网交通预测里的工作",
+        "output": "{\"queries\":[\"STGCN traffic forecasting\"],\"focus\":\"想找 STGCN 用在路网交通预测里的工作\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "找 2021 年之前的图注意力网络节点分类研究",
+        "output": "{\"queries\":[\"node classification graph attention networks\"],\"focus\":\"找 2021 幸福\",\"year_from\":null,\"year_to\":2020,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "有把检索增强生成用到代码补全的论文吗，2023年起",
+        "output": "{\"queries\":[\"code completion retrieval augmented generation\"],\"focus\":\"有把检索增强生成用到代码补全的论文吗，2023年起\",\"year_from\":2023,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "帮我找英文文章，讲 ColBERT 的后期交互，排除博客和教程",
+        "output": "{\"queries\":[\"ColBERT later interaction\"],\"focus\":\"帮我找英文文章，讲 ColBERT 的后期交互，排除博客和教程\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"blog tutorial\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "找2020至2023年对话检索里的上下文查询改写",
+        "output": "{\"queries\":[\"contextual dialogue retrieval\"],\"focus\":\"找2020至2023年对话检索里的上下文查询改写\",\"year_from\":2020,\"year_to\":2023,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "找量化感知训练用于语音增强的论文，排除综述",
+        "output": "{\"queries\":[\"quantized attention speech enhancement\"],\"focus\":\"找量化感知训练用于语音增强的论文，排除综述\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"survey\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "找2024年及以后用大语言模型自动生成数据清洗规则的研究",
+        "output": "{\"queries\":[\"large language models data cleaning data cleaning rules\"],\"focus\":\"找2024年及以后用大语言模型自动生成数据清洗规则的研究\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "想找 Perceiver IO 用于点云分割的研究，排除 survey",
+        "output": "{\"queries\":[\"Perceiver IO point cloud segmentation\"],\"focus\":\"想找 Perceiver IO 用于点云分割的研究，排除 survey\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"survey\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "查一下2019到2022年间用迁移学习进行风机故障诊断的论文",
+        "output": "{\"queries\":[\"wind turbine fault diagnosis transfer learning\"],\"focus\":\"查一下2019到2022年间用迁移学习进行风机故障诊断的论文\",\"year_from\":2019,\"year_to\":2022,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "查 2024 年之前用时序图做金融欺诈检测的工作，排除评论文章",
+        "output": "{\"queries\":[\"sequence diagrams fraud detection financial fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection fraud detection",
+        "valid": false,
+        "constraints": false,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "我想找有哪些方法用不确定性估计做主动学习",
+        "output": "{\"queries\":[\"uncertainty estimation active learning\"],\"focus\":\"我想找有哪些方法用不确定性估计做主动学习\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "仅限 2019 至 2022 年，想读用动态贝叶斯网络做事故严重程度估计的论文，跳过综述",
+        "output": "{\"queries\":[\"dynamic Bayesian networks accident severity estimation\"],\"focus\":\"仅限 2019 至 2022 年，想读用动态贝叶斯网络做事故严重程度估计的论文，跳过综述\",\"year_from\":2019,\"year_to\":2022,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "不看教程，帮我查高架道路上的多源轨迹融合研究，2020 年起",
+        "output": "{\"queries\":[\"highway multi-source trajectory fusion\"],\"focus\":\"不看教程，帮我查高架道路上的多源轨迹融合研究，2020 年起\",\"year_from\":2020,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "想了解行人流量的时空预测，2022 年之前的文章就好",
+        "output": "{\"queries\":[\"spatio-temporal pedestrian flow forecasting\"],\"focus\":\"想了解行人流量的时空预测，2022 年之前的文章就好\",\"year_from\":null,\"year_to\":2022,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "面向公交调度的多智能体强化学习，有哪些论文？",
+        "output": "{\"queries\":[\"multi-agent reinforcement learning bus scheduling\"],\"focus\":\"面向公交调度的多智能体强化学习\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "检索开放域问答中用反事实负例训练检索器的研究，起止年份为 2021 和 2024",
+        "output": "{\"queries\":[\"retrieval open-domain question answering counterfactual negative examples\"],\"focus\":\"检索开放域问答中用反事实负例训练检索器的研究，起止年份为 2021 和 2024\",\"year_from\":2021,\"year_to\":2024,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "读点关于跨语言专利检索的工作，2023 年及以前，博客、教程都不用",
+        "output": "{\"queries\":[\"cross-language patent retrieval\"],\"focus\":\"读点关于跨语言专利检索的工作，2023 年及以前，博客、教程都不用\",\"year_from\":null,\"year_to\":2023,\"excluded_terms\":[\"blog\",\"tutorial\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "学术推荐里如何用引文网络做冷启动？排除社论",
+        "output": "{\"queries\":[\"cold-start citation networks\"],\"focus\":\"学术推荐里如何用引文网络做冷启动？排除社论\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"social science\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "2021 年以后研究检索增强生成的证据冲突处理，排除评论文章",
+        "output": "{\"queries\":[\"evidence conflict retrieval generation retrieval\"],\"focus\":\"2021 年以后研究检索增强生成的证据冲突处理，排除评论文章\",\"year_from\":2022,\"year_to\":null,\"excluded_terms\":[\"comment article\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "只查 2022 年用于长文本的稀疏注意力研究",
+        "output": "{\"queries\":[\"sparse attention long text\"],\"focus\":\"只查 2022 年用于长文本的稀疏注意力研究\",\"year_from\":2022,\"year_to\":2022,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "对话摘要里的说话人归因，想找相关论文，不要博客",
+        "output": "{\"queries\":[\"speaker attribution dialogue summary\"],\"focus\":\"想找相关论文，不要博客\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"blog\",\"bloggers\",\"bloggers'\",\"bloggers' blogs\",\"bloggers' blog\",\"bloggers' blogs blogs\",\"bloggers' blog blogs\",\"bloggers' blog blog\",\"bloggers' blog blogs blogs\",\"bloggers' blog blog blog\",\"bloggers' blog blog blog blog\",\"bloggers' blog blog blog blog blog\",\"bloggers' blog blog blog blog blog blog\",\"bloggers' blog blog blog blog blog blog blog\",\"bloggers' blog blog blog blog blog blog blog blog\",\"bloggers' blog blog blog blog blog blog blog blog blog\",\"bloggers' blog blog blog blog blog blog blog blog blog blog\",\"blog",
+        "valid": false,
+        "constraints": false,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "有没有人研究非结构化表格上的问答？2018 到 2023 年均可",
+        "output": "{\"queries\":[\"nonstructured tables QA\"],\"focus\":\"有没有人研究非结构化表格上的问答？2018 到 2023 年均可\",\"year_from\":2018,\"year_to\":2023,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "帮我搜模型编辑后的知识一致性评估，不看 review，2023 年及以后",
+        "output": "{\"queries\":[\"knowledge consistency evaluation model editing\"],\"focus\":\"帮我搜模型编辑后的知识一致性评估，不看 review，2023 年及以后\",\"year_from\":null,\"year_to\":2023,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "2019 年前的工作里，找单目深度估计使用自监督学习的文章",
+        "output": "{\"queries\":[\"monocular depth estimation self-supervised learning\"],\"focus\":\"2019 年前的工作里，找单目深度估计使用自监督学习的文章\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "基于扩散模型做低剂量 CT 重建，不要教程和综述，年份不限",
+        "output": "{\"queries\":[\"diffusion model low dose CT reconstruction\"],\"focus\":\"不要教程和综述，年份不限\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"tutorial review\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "从 2020 年开始的红外小目标检测论文，想看用特征金字塔的",
+        "output": "{\"queries\":[\"feature pyramid infrared small target detection\"],\"focus\":\"从 2020 年开始的红外小目标检测论文，想看用特征金字塔的\",\"year_from\":2020,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "2025 年及以前，关于图神经网络做配电网状态估计的研究，排除社论和教程",
+        "output": "{\"queries\":[\"state estimation distribution graph neural networks distribution networks\"],\"focus\":\"2025 年及以前，关于图神经网络做配电网状态估计的研究，排除社论和教程\",\"year_from\":null,\"year_to\":2025,\"excluded_terms\":[\"social media\",\"tutorial\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "用弱监督模型识别说话人情绪的论文有哪些，只看 2024 年发表的",
+        "output": "{\"queries\":[\"weakly supervised speaker emotion recognition\"],\"focus\":\"用弱监督模型识别说话人情绪的论文有哪些，只看 2024 年发表的\",\"year_from\":2024,\"year_to\":2024,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "请帮忙检索图扩散模型的分子性质预测应用，不看综述",
+        "output": "{\"queries\":[\"graph diffusion molecular property prediction\"],\"focus\":\"请帮忙检索图扩散模型的分子性质预测应用，不看综述\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "想了解多源气象数据的缺失值估计，研究需在 2017 年之后，博客不要",
+        "output": "{\"queries\":[\"missing data estimation multi-source meteorological data\"],\"focus\":\"想了解多源气象数据的缺失值估计，研究需在 2017 幸存者\",\"year_from\":2017,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "2021 至 2025 年间用分位数回归预测建筑能耗的论文，排除评论",
+        "output": "{\"queries\":[\"building energy consumption quantile regression forecasting\"],\"focus\":\"2021 至 2025 年间用分位数回归预测建筑能耗的论文，排除评论\",\"year_from\":2021,\"year_to\":2025,\"excluded_terms\":[\"comment\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      }
+    ]
+  },
+  "after": {
+    "total": 32,
+    "valid": 32,
+    "constraints": 25,
+    "keywords": 28,
+    "all_correct": 21,
+    "examples": [
+      {
+        "question": "找2022到2025年基于强化学习做交通信号控制的文章，不看综述",
+        "output": "{\"queries\":[\"reinforcement learning traffic signal control\"],\"focus\":\"找2022到2025年基于强化学习做交通信号控制的文章，不看综述\",\"year_from\":2022,\"year_to\":2025,\"excluded_terms\":[\"survey\",\"review\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "想找 STGCN 用在路网交通预测里的工作",
+        "output": "{\"queries\":[\"STGCN traffic forecasting\"],\"focus\":\"想找 STGCN 用在路网交通预测里的工作\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "找 2021 年之前的图注意力网络节点分类研究",
+        "output": "{\"queries\":[\"graph attention networks node classification\"],\"focus\":\"找 2021 年之前的图注意力网络节点分类研究\",\"year_from\":null,\"year_to\":2020,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "有把检索增强生成用到代码补全的论文吗，2023年起",
+        "output": "{\"queries\":[\"retrieval augmented generation code completion\"],\"focus\":\"有把检索增强生成用到代码补全的论文吗，2023年起\",\"year_from\":2023,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "帮我找英文文章，讲 ColBERT 的后期交互，排除博客和教程",
+        "output": "{\"queries\":[\"ColBERT later interaction\"],\"focus\":\"帮我找英文文章，讲 ColBERT 的后期交互，排除博客和教程\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"blog\",\"tutorial\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "找2020至2023年对话检索里的上下文查询改写",
+        "output": "{\"queries\":[\"dialog retrieval context query rewriting\"],\"focus\":\"找2020至2023年对话检索里的上下文查询改写\",\"year_from\":2020,\"year_to\":2023,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "找量化感知训练用于语音增强的论文，排除综述",
+        "output": "{\"queries\":[\"quantized aware training speech enhancement\"],\"focus\":\"找量化感知训练用于语音增强的论文，排除综述\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"survey\",\"review\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "找2024年及以后用大语言模型自动生成数据清洗规则的研究",
+        "output": "{\"queries\":[\"large language model data generation data cleaning rules\"],\"focus\":\"找2024年及以后用大语言模型自动生成数据清洗规则的研究\",\"year_from\":2024,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "想找 Perceiver IO 用于点云分割的研究，排除 survey",
+        "output": "{\"queries\":[\"Perceiver IO point cloud segmentation\"],\"focus\":\"想找 Perceiver IO 用于点云分割的研究，排除 survey\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"survey\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "查一下2019到2022年间用迁移学习进行风机故障诊断的论文",
+        "output": "{\"queries\":[\"transfer learning wind turbine fault diagnosis\"],\"focus\":\"查一下2019到2022年间用迁移学习进行风机故障诊断的论文\",\"year_from\":2019,\"year_to\":2022,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "查 2024 年之前用时序图做金融欺诈检测的工作，排除评论文章",
+        "output": "{\"queries\":[\"temporal graph financial fraud detection\"],\"focus\":\"查 2024 年之前用时序图做金融欺诈检测的工作，排除评论文章\",\"year_from\":null,\"year_to\":2023,\"excluded_terms\":[\"commentary articles\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "我想找有哪些方法用不确定性估计做主动学习",
+        "output": "{\"queries\":[\"uncertainty estimation active learning\"],\"focus\":\"我想找有哪些方法用不确定性估计做主动学习\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "仅限 2019 至 2022 年，想读用动态贝叶斯网络做事故严重程度估计的论文，跳过综述",
+        "output": "{\"queries\":[\"dynamic Bayesian networks accident severity estimation\"],\"focus\":\"仅限 2019 至 2022 年，想读用动态贝叶斯网络做事故严重程度估计的论文，跳过综述\",\"year_from\":2019,\"year_to\":2022,\"excluded_terms\":[\"survey\",\"review\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "不看教程，帮我查高架道路上的多源轨迹融合研究，2020 年起",
+        "output": "{\"queries\":[\"highway multi-modal trajectory fusion\"],\"focus\":\"不看教程，帮我查高架道路上的多源轨迹融合研究，2020 年起\",\"year_from\":2020,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "想了解行人流量的时空预测，2022 年之前的文章就好",
+        "output": "{\"queries\":[\"spatiotemporal pedestrian flow forecasting\"],\"focus\":\"想了解行人流量的时空预测，2022 年之前的文章就好\",\"year_from\":null,\"year_to\":2021,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "面向公交调度的多智能体强化学习，有哪些论文？",
+        "output": "{\"queries\":[\"multi-agent reinforcement learning bus scheduling\"],\"focus\":\"面向公交调度的多智能体强化学习，有哪些论文？\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "检索开放域问答中用反事实负例训练检索器的研究，起止年份为 2021 和 2024",
+        "output": "{\"queries\":[\"counterfactual negative examples open-domain question answering retrieval\"],\"focus\":\"检索开放域问答中用反事实负例训练检索器的研究，起止年份为 2021 和 2024\",\"year_from\":2021,\"year_to\":2024,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "读点关于跨语言专利检索的工作，2023 年及以前，博客、教程都不用",
+        "output": "{\"queries\":[\"cross-lingual patent search\"],\"focus\":\"读点关于跨语言专利检索的工作，2023 年及以前，博客、教程都不用\",\"year_from\":null,\"year_to\":2023,\"excluded_terms\":[\"blog\",\"tutorial\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "学术推荐里如何用引文网络做冷启动？排除社论",
+        "output": "{\"queries\":[\"cold-start academic recommendation citation networks\"],\"focus\":\"学术推荐里如何用引文网络做冷启动？排除社论\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"social commentary\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "2021 年以后研究检索增强生成的证据冲突处理，排除评论文章",
+        "output": "{\"queries\":[\"retrieval augmented generation evidence conflict resolution\"],\"focus\":\"2021 年以后研究检索增强生成的证据冲突处理，排除评论文章\",\"year_from\":2022,\"year_to\":null,\"excluded_terms\":[\"commentary articles\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "只查 2022 年用于长文本的稀疏注意力研究",
+        "output": "{\"queries\":[\"sparse self-attention long text generation\"],\"focus\":\"只查 2022 年用于长文本的稀疏注意力研究\",\"year_from\":2022,\"year_to\":2022,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": false,
+        "all_correct": false
+      },
+      {
+        "question": "对话摘要里的说话人归因，想找相关论文，不要博客",
+        "output": "{\"queries\":[\"dialogue summarization speaker attribution\"],\"focus\":\"对话摘要里的说话人归因，想找相关论文，不要博客\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"blog\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "有没有人研究非结构化表格上的问答？2018 到 2023 年均可",
+        "output": "{\"queries\":[\"non-structured tables question answering\"],\"focus\":\"有没有人研究非结构化表格上的问答？2018 到 2023 年均可\",\"year_from\":2018,\"year_to\":2023,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "帮我搜模型编辑后的知识一致性评估，不看 review，2023 年及以后",
+        "output": "{\"queries\":[\"knowledge consistency evaluation model editing\"],\"focus\":\"帮我搜模型编辑后的知识一致性评估，不看 review，2023 年及以后\",\"year_from\":2023,\"year_to\":null,\"excluded_terms\":[\"review\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "2019 年前的工作里，找单目深度估计使用自监督学习的文章",
+        "output": "{\"queries\":[\"self-supervised learning monocular depth estimation\"],\"focus\":\"2019 年前的工作里，找单目深度估计使用自监督学习的文章\",\"year_from\":null,\"year_to\":2019,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "基于扩散模型做低剂量 CT 重建，不要教程和综述，年份不限",
+        "output": "{\"queries\":[\"diffusion models low-dose CT reconstruction\"],\"focus\":\"基于扩散模型做低剂量 CT 重建，不要教程和综述，年份不限\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"survey\",\"review\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      },
+      {
+        "question": "从 2020 年开始的红外小目标检测论文，想看用特征金字塔的",
+        "output": "{\"queries\":[\"feature pyramid infrared small object detection\"],\"focus\":\"从 2020 年开始的红外小目标检测论文，想看用特征金字塔的\",\"year_from\":2020,\"year_to\":null,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "2025 年及以前，关于图神经网络做配电网状态估计的研究，排除社论和教程",
+        "output": "{\"queries\":[\"graph neural networks distribution network state estimation\"],\"focus\":\"2025 年及以前，关于图神经网络做配电网状态估计的研究，排除社论和教程\",\"year_from\":null,\"year_to\":2025,\"excluded_terms\":[\"editorial\",\"tutorial\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "用弱监督模型识别说话人情绪的论文有哪些，只看 2024 年发表的",
+        "output": "{\"queries\":[\"weakly supervised speaker emotion recognition\"],\"focus\":\"用弱监督模型识别说话人情绪的论文有哪些，只看 2024 年发表的\",\"year_from\":2024,\"year_to\":2024,\"excluded_terms\":[]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "请帮忙检索图扩散模型的分子性质预测应用，不看综述",
+        "output": "{\"queries\":[\"graph diffusion molecular property prediction\"],\"focus\":\"请帮忙检索图扩散模型的分子性质预测应用，不看综述\",\"year_from\":null,\"year_to\":null,\"excluded_terms\":[\"survey\",\"review\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "想了解多源气象数据的缺失值估计，研究需在 2017 年之后，博客不要",
+        "output": "{\"queries\":[\"missing data estimation multivariate meteorological data\"],\"focus\":\"想了解多源气象数据的缺失值估计，研究需在 2017 年之后，博客不要\",\"year_from\":2018,\"year_to\":null,\"excluded_terms\":[\"blog\"]}",
+        "valid": true,
+        "constraints": true,
+        "keywords": true,
+        "all_correct": true
+      },
+      {
+        "question": "2021 至 2025 年间用分位数回归预测建筑能耗的论文，排除评论",
+        "output": "{\"queries\":[\"quantile regression building energy demand forecasting\"],\"focus\":\"2021 至 2025 年间用分位数回归预测建筑能耗的论文，排除评论\",\"year_from\":2021,\"year_to\":2025,\"excluded_terms\":[\"comment\"]}",
+        "valid": true,
+        "constraints": false,
+        "keywords": true,
+        "all_correct": false
+      }
+    ]
+  },
+  "by_split": {
+    "pilot_12": {
+      "before": {
+        "total": 12,
+        "valid": 11,
+        "constraints": 7,
+        "keywords": 8,
+        "all_correct": 6
+      },
+      "after": {
+        "total": 12,
+        "valid": 12,
+        "constraints": 11,
+        "keywords": 9,
+        "all_correct": 8
+      }
+    },
+    "new_holdout_20": {
+      "before": {
+        "total": 20,
+        "valid": 19,
+        "constraints": 7,
+        "keywords": 16,
+        "all_correct": 6
+      },
+      "after": {
+        "total": 20,
+        "valid": 20,
+        "constraints": 14,
+        "keywords": 19,
+        "all_correct": 13
+      }
+    }
+  }
+}

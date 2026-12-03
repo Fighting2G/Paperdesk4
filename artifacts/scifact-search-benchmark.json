@@ -1,0 +1,56 @@
+{
+  "dataset": "BEIR SciFact / test",
+  "dataset_url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+  "dataset_sha256": {
+    "corpus.jsonl": "dec31c8182f3d744c7d2c09423756fd1d17cbef75808db13ba01cc0aab4d1ac6",
+    "queries.jsonl": "8ff84a7c903f722981cd8d595c022660140c51867b27608a6d4910db86080313",
+    "qrels/test.tsv": "0864bb985e0ca2367ba217977e72004d549054b2b06666ed9d4825ac7c21284c"
+  },
+  "queries": 300,
+  "corpus": 5183,
+  "judgments": "Official positive qrels; unjudged documents are scored as nonrelevant.",
+  "setup": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "embedding_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "reranker_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "rerank_depth": 30,
+    "rrf_k": 60,
+    "device": "cuda:0",
+    "versions": {
+      "torch": "2.7.1+cu118",
+      "sentence-transformers": "6.1.0",
+      "transformers": "5.19.0"
+    },
+    "bm25_index_seconds": 0.814,
+    "model_load_seconds": 25.402,
+    "document_encoding_seconds": 174.858,
+    "latency_scope": "Local per-query stages with an in-memory index and precomputed document vectors. Excludes metadata APIs and query rewriting."
+  },
+  "results": {
+    "bm25": {
+      "precision@5": 0.157333,
+      "recall@10": 0.790778,
+      "mrr@10": 0.640914,
+      "ndcg@10": 0.672688,
+      "p50_ms": 11.23,
+      "p95_ms": 21.48
+    },
+    "hybrid": {
+      "precision@5": 0.167333,
+      "recall@10": 0.834556,
+      "mrr@10": 0.685931,
+      "ndcg@10": 0.716997,
+      "p50_ms": 51.2,
+      "p95_ms": 91.59
+    },
+    "rerank": {
+      "precision@5": 0.164,
+      "recall@10": 0.830111,
+      "mrr@10": 0.661918,
+      "ndcg@10": 0.695524,
+      "p50_ms": 444.56,
+      "p95_ms": 999.47
+    }
+  }
+}
